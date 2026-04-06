@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🚀 別家收月費，我們送軟體！｜4/11 台中 AI 實戰論壇</title>
+<meta name="description" content="4月11日台中 AI 輕鬆學實戰論壇：90秒打造數位分身、SC系統 vs 主流AI實測對決。新朋友只要800元，報名就送軟體福利！" />
+<style>
+:root{
+--bg:#f8f0f7;
+--bg-soft:#faf5fb;
+--paper:rgba(255,255,255,.88);
+--text:#2c1f2e;
+--muted:#6b4f6a;
+--muted-2:#8c6d8a;
+--line:#d8c0d5;
+--accent:#9872a4;
+--accent-2:#c2709b;
+--gold:#b88ab8;
+--max:1180px;
+--shadow:0 20px 60px rgba(152,114,164,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(var(--max),calc(100% - 32px));margin:auto}
+.section{padding:88px 0}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:900;color:#8c6d8a}
+.hero{position:relative;overflow:hidden;padding:82px 0 88px;background:linear-gradient(135deg,#f8f0f7 0%,#f0ddee 45%,#e8d0e5 100%)}
+.hero-grid,.cards,.route-grid,.footer-cta,.proof-grid,.meta-grid,.fit-grid{display:grid;gap:24px}
+.hero-grid{grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.meta-grid{grid-template-columns:repeat(3,1fr);margin-top:34px}
+.cards{grid-template-columns:repeat(3,1fr);margin-top:30px}
+.fit-grid{grid-template-columns:repeat(4,1fr);margin-top:26px}
+.proof-grid{grid-template-columns:1.05fr .95fr;align-items:start;margin-top:28px}
+.route-grid{grid-template-columns:repeat(2,1fr);margin-top:30px}
+.footer-cta{grid-template-columns:1fr 320px;align-items:center;gap:32px}
+.chip{display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;border:1px solid var(--gold);background:rgba(255,255,255,.75);font-weight:800;color:#6b4f6a;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+.headline{font-size:clamp(42px,6vw,74px);line-height:.96;font-weight:900;margin:14px 0 10px;letter-spacing:-.03em;color:var(--accent)}
+.subheadline{font-size:clamp(23px,3vw,34px);color:var(--accent-2);font-weight:900}
+.lead{font-size:clamp(18px,2vw,21px);color:#4e3b4e;margin-top:20px;max-width:760px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 28px;border-radius:999px;font-weight:900;transition:.22s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 14px 34px rgba(152,114,164,.18)}
+.btn-secondary{border:1px solid var(--accent);background:rgba(255,255,255,.78);color:var(--accent)}
+.hero-box,.card,.price-box,.route-card,.signup-card,.qr-panel,.proof-card,.fit-card{background:var(--paper);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow)}
+.badge{display:inline-block;background:var(--accent-2);color:#fff;padding:6px 12px;border-radius:999px;font-weight:900;font-size:13px}
+.countdown{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#f0e0f0;border:1px solid #d8c0d5;padding:14px 20px;border-radius:18px;margin-top:22px;font-weight:900;box-shadow:0 8px 20px rgba(152,114,164,.08)}
+.count-live{display:inline-flex;align-items:center;gap:10px}
+.count-timer{display:inline-flex;flex-wrap:wrap;gap:10px}
+.time-box{min-width:72px;padding:10px 12px;border-radius:14px;background:#fff;border:1px solid #d8c0d5;text-align:center;box-shadow:0 6px 16px rgba(152,114,164,.06)}
+.time-box strong{display:block;font-size:22px;line-height:1.1;color:#7a4c7a}
+.time-box span{display:block;margin-top:4px;font-size:12px;color:#8c6d8a;font-weight:800;letter-spacing:.08em}
+.count-dot{width:10px;height:10px;border-radius:999px;background:#c2709b}
+.meta-card,.fit-card{padding:20px}
+.meta-card strong{display:block;margin-top:6px;font-size:28px;line-height:1.2;color:var(--accent)}
+h2{font-size:clamp(32px,4vw,52px);margin:0 0 14px;font-weight:900;line-height:1.12;letter-spacing:-.02em;color:var(--accent)}
+.section-lead{font-size:19px;color:var(--muted);max-width:860px}
+.card{padding:26px;transition:.22s ease}
+.card:hover{transform:translateY(-4px)}
+.num{width:48px;height:48px;border-radius:999px;display:grid;place-items:center;background:#e8d0e5;color:var(--accent);font-weight:900}
+.flow-sub{margin-top:18px;font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#8c6d8a}
+.flow-title{margin-top:8px;font-size:28px;font-weight:900;line-height:1.15;color:var(--accent)}
+.flow-text{margin-top:12px;color:var(--muted)}
+.highlight{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;padding:80px 0;text-align:center}
+.highlight .eyebrow{font-size:18px;letter-spacing:0.1em;margin-bottom:8px}
+.highlight h2{font-size:clamp(38px,7.5vw,72px);line-height:1.05;margin-bottom:12px}
+.highlight p{font-size:21px;line-height:1.55;margin:0 auto;max-width:860px}
+
+/* 學員優惠加大字體 */
+.price{font-size:clamp(58px,8vw,82px);}
+.price-box .checklist div, .price-box > div:last-child {font-size:18px; line-height:1.6;}
+
+/* 行動版再加大 */
+@media (max-width: 640px) {
+    .highlight .eyebrow {font-size:20px;}
+    .highlight h2 {font-size:52px !important;}
+    .highlight p {font-size:22px;}
+    .price {font-size:68px !important;}
+    .price-box .checklist div, .price-box > div:last-child {font-size:20px;}
+}
+
+/* ===== FIX: spacing & readability ===== */
+.card,.proof-card,.price-box,.route-card,.signup-card,.hero-box{
+  padding:36px 32px !important;
+  line-height:1.9;
+}
+h3,h4{margin-bottom:12px;}
+p{margin:10px 0;}
+
+/* ===== FIX: highlight readability ===== */
+.highlight{color:#fff !important;}
+.highlight h2{color:#fff !important;text-shadow:0 4px 12px rgba(0,0,0,.2);}
+.highlight p{color:rgba(255,255,255,.9);}
+.highlight strong{color:#fff !important;}
+
+
+/* ===== FIX QR CENTER ===== */
+.footer-cta{
+  display:grid;
+  grid-template-columns:1fr 320px;
+  align-items:center;
+  gap:32px;
+}
+.qr-panel{
+  text-align:center !important;
+  padding:32px 24px !important;
+}
+.qr-panel img{
+  margin:0 auto !important;
+}
+
+/* ===== FIX HIGHLIGHT ===== */
+.highlight .eyebrow{
+  color:#ffffff !important;
+  font-size:24px !important;
+  font-weight:900;
+}
+.highlight h2{
+  color:#ffffff !important;
+  font-size:clamp(42px,6vw,72px) !important;
+}
+
+
+
+/* ===== Base utility styles added ===== */
+.small-note{margin-top:10px;font-size:14px;color:var(--muted-2)}
+.muted-2{color:var(--muted-2)}
+.price-wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(320px,.98fr);gap:28px;align-items:start}
+.price-box{padding:34px 30px}
+.price-box .checklist{display:grid;gap:10px;margin-top:18px;color:var(--muted)}
+.route-card{padding:26px 24px;height:100%;transition:.22s ease}
+.route-card:hover{transform:translateY(-4px)}
+.route-head{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.entry-icon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:112px;padding:14px 12px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(152,114,164,.08);font-size:13px;font-weight:900;color:var(--accent)}
+.entry-emoji{position:relative;font-size:34px;line-height:1}
+.entry-emoji.team{font-size:32px}
+.accent-mark{position:absolute;right:-10px;bottom:-8px;font-size:18px}
+.signup-card{padding:34px 32px}
+.qr-real img{width:min(100%,220px);height:auto}
+.signup{padding:0 0 88px}
+.testimonial-section .card strong{display:block;margin-top:14px;color:var(--accent)}
+footer{padding:28px 16px 108px;text-align:center;color:var(--muted);font-size:14px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:12px;justify-content:center;align-items:center;padding:12px 16px;background:rgba(248,240,247,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(152,114,164,.08)}
+.sticky a{flex:1;max-width:220px;display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border-radius:999px;border:1px solid var(--accent);background:#fff;color:var(--accent);font-weight:900}
+.sticky a.primary{background:var(--accent);color:#fff}
+
+/* ===== Tablet ===== */
+@media (max-width: 1024px){
+  .section{padding:72px 0}
+  .hero{padding:64px 0 72px}
+  .hero-grid,.proof-grid,.price-wrap,.footer-cta{grid-template-columns:1fr}
+  .meta-grid{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:1fr}
+  .fit-grid{grid-template-columns:repeat(2,1fr)}
+  .route-grid{grid-template-columns:1fr}
+  .testimonial-section .container > div[style*="grid-template-columns:repeat(3,1fr)"]{grid-template-columns:repeat(2,1fr) !important}
+  .footer-cta{gap:24px}
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 640px){
+  body{line-height:1.75}
+  .container{width:min(var(--max),calc(100% - 22px))}
+  .section{padding:52px 0}
+  .hero{padding:42px 0 52px}
+  .chip{font-size:12px;padding:9px 14px}
+  .headline{font-size:clamp(34px,11vw,52px);line-height:1.02;margin:12px 0 10px}
+  .subheadline{font-size:clamp(20px,6vw,28px);line-height:1.25}
+  .lead{font-size:17px;margin-top:16px}
+  .btn-row{gap:10px}
+  .btn{width:100%;padding:15px 18px;font-size:16px}
+  .hero-box,.card,.price-box,.route-card,.signup-card,.qr-panel,.proof-card,.fit-card,.meta-card{border-radius:22px !important}
+  .card,.proof-card,.price-box,.route-card,.signup-card,.hero-box{padding:22px 18px !important}
+  .meta-grid{grid-template-columns:1fr;gap:14px;margin-top:22px}
+  .meta-card strong{font-size:24px}
+  .countdown{padding:14px 14px;border-radius:18px;gap:12px}
+  .count-live{font-size:14px;line-height:1.7}
+  .count-timer{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .time-box{min-width:0;padding:10px 6px;border-radius:12px}
+  .time-box strong{font-size:19px}
+  .time-box span{font-size:11px}
+  h2{font-size:clamp(28px,8vw,36px);line-height:1.18}
+  .section-lead{font-size:17px}
+  .flow-title{font-size:23px}
+  .proof-grid,.price-wrap,.footer-cta{grid-template-columns:1fr;gap:16px}
+  .fit-grid{grid-template-columns:1fr;gap:14px}
+  .route-head{align-items:flex-start;flex-direction:column}
+  .entry-icon{min-width:0;width:100%;flex-direction:row;justify-content:flex-start;padding:12px 14px;border-radius:18px}
+  .entry-emoji,.entry-emoji.team{font-size:30px}
+  .accent-mark{right:-8px;bottom:-5px;font-size:16px}
+  .highlight{padding:52px 0}
+  .highlight .eyebrow{font-size:18px !important;letter-spacing:.08em}
+  .highlight h2{font-size:clamp(32px,10vw,44px) !important;line-height:1.12}
+  .highlight p{font-size:18px;line-height:1.75}
+  .price{font-size:56px !important;line-height:1}
+  .price-box .checklist div,.price-box > div:last-child{font-size:17px !important}
+  .signup{padding:0 0 92px}
+  .qr-panel{padding:24px 18px !important}
+  .qr-real img{width:min(100%,180px)}
+  .testimonial-section .container > div[style*="grid-template-columns:repeat(3,1fr)"]{grid-template-columns:1fr !important;gap:16px !important}
+  #digital-human-info .proof-card{padding:22px 18px !important}
+  #digital-human-info div[style*="font-size:19px"]{font-size:17px !important;line-height:1.85 !important}
+  footer{padding-bottom:106px}
+  .sticky{padding:10px 12px;gap:10px}
+  .sticky a{padding:13px 14px;font-size:15px;max-width:none}
+}
+
+/* ===== Small mobile ===== */
+@media (max-width: 390px){
+  .container{width:calc(100% - 18px)}
+  .headline{font-size:32px}
+  .subheadline{font-size:19px}
+  .count-timer{grid-template-columns:repeat(2,1fr)}
+  .time-box strong{font-size:18px}
+  .highlight h2{font-size:30px !important}
+  .price{font-size:50px !important}
+}
+
+
+/* ===== Smart reading mode toggle ===== */
+.reading-toggle{
+  position:fixed;top:14px;right:14px;z-index:90;
+  display:none;align-items:center;gap:8px;
+  padding:10px 14px;border-radius:999px;border:1px solid rgba(152,114,164,.28);
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  box-shadow:0 10px 28px rgba(152,114,164,.14);
+  color:var(--accent);font-weight:900;font-size:14px;cursor:pointer;
+}
+.reading-toggle .dot{width:8px;height:8px;border-radius:999px;background:var(--accent-2)}
+.reading-toast{
+  position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(10px);
+  z-index:95;opacity:0;pointer-events:none;transition:.25s ease;
+  width:min(92vw,420px);padding:12px 16px;border-radius:16px;
+  background:rgba(44,31,46,.94);color:#fff;font-size:14px;line-height:1.6;
+  box-shadow:0 16px 36px rgba(0,0,0,.18)
+}
+.reading-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+body.elder-mode .reading-toggle{background:rgba(152,114,164,.95);color:#fff}
+body.elder-mode .reading-toggle .dot{background:#fff}
+@media (max-width: 640px){
+  .reading-toggle{display:inline-flex}
+  body.elder-mode{font-size:18px;line-height:1.88}
+  body.elder-mode .container{width:min(var(--max),calc(100% - 18px))}
+  body.elder-mode .section{padding:62px 0}
+  body.elder-mode .hero{padding:48px 0 58px}
+  body.elder-mode .chip{font-size:14px;padding:11px 16px}
+  body.elder-mode .eyebrow{font-size:13px;letter-spacing:.18em}
+  body.elder-mode .headline{font-size:clamp(38px,12vw,56px) !important;line-height:1.12}
+  body.elder-mode .subheadline{font-size:clamp(24px,7vw,30px) !important;line-height:1.35}
+  body.elder-mode .lead,
+  body.elder-mode .section-lead,
+  body.elder-mode p,
+  body.elder-mode .flow-text,
+  body.elder-mode .count-live,
+  body.elder-mode .price-box .checklist div,
+  body.elder-mode #digital-human-info div[style*="font-size:19px"]{font-size:19px !important;line-height:1.95 !important}
+  body.elder-mode h2{font-size:clamp(31px,9vw,40px) !important;line-height:1.3}
+  body.elder-mode h3{font-size:24px !important;line-height:1.35}
+  body.elder-mode .flow-title{font-size:26px}
+  body.elder-mode .btn{font-size:18px;padding:18px 18px}
+  body.elder-mode .card,
+  body.elder-mode .proof-card,
+  body.elder-mode .price-box,
+  body.elder-mode .route-card,
+  body.elder-mode .signup-card,
+  body.elder-mode .hero-box,
+  body.elder-mode .qr-panel{padding:26px 20px !important}
+  body.elder-mode .meta-card strong{font-size:28px !important}
+  body.elder-mode .time-box{padding:12px 8px}
+  body.elder-mode .time-box strong{font-size:22px !important}
+  body.elder-mode .time-box span{font-size:13px !important}
+  body.elder-mode .highlight{padding:60px 0}
+  body.elder-mode .highlight .eyebrow{font-size:20px !important}
+  body.elder-mode .highlight h2{font-size:clamp(35px,10vw,46px) !important}
+  body.elder-mode .highlight p{font-size:20px !important;line-height:1.9}
+  body.elder-mode .price{font-size:62px !important}
+  body.elder-mode .sticky a{font-size:16px;padding:15px 14px}
+}
+@media (max-width: 390px){
+  body.elder-mode .count-timer{grid-template-columns:repeat(2,1fr)}
+  body.elder-mode .headline{font-size:36px !important}
+  body.elder-mode .subheadline{font-size:23px !important}
+}
+
+</style>
+</head>
+<body>
+
+<button class="reading-toggle" id="reading-toggle" type="button" aria-pressed="false" aria-label="切換長輩閱讀模式">
+  <span class="dot"></span><span id="reading-toggle-text">長輩模式</span>
+</button>
+<div class="reading-toast" id="reading-toast" aria-live="polite"></div>
+
+
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="chip">2026年4月11日｜台中｜09:30–16:30</span>
+      <div class="eyebrow" style="margin-top:18px">AI 實戰論壇</div>
+      <h1 class="headline">別家收月費<br>我們送軟體！</h1>
+      <div class="subheadline">4/11 台中 AI 輕鬆學實戰論壇</div>
+      <p class="lead">從素人到自媒體高手的捷徑！90秒打造專屬數位分身、現場 SC 系統 vs 主流 AI 實測對決。零基礎也能輕鬆上手，回去立刻應用在創作與獲客。</p>
+
+      <div class="countdown">
+        <div class="count-live"><span class="count-dot"></span> 限量席次｜目前已報名 <span id="live-count">32</span> 人｜剩餘 <span id="remaining-count">28</span> 席</div>
+        <div class="count-timer" id="countdown-timer">
+          <div class="time-box"><strong id="days">--</strong><span>天</span></div>
+          <div class="time-box"><strong id="hours">--</strong><span>時</span></div>
+          <div class="time-box"><strong id="minutes">--</strong><span>分</span></div>
+          <div class="time-box"><strong id="seconds">--</strong><span>秒</span></div>
+        </div>
+      </div>
+      <div class="small-note">名額有限，越早報名越安心！</div>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://lin.ee/rjiCsoa" target="_blank" rel="noopener noreferrer">立即報名</a>
+        <a class="btn btn-secondary" href="#agenda">看活動亮點</a>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-card hero-box"><div class="muted-2">新朋友體驗價</div><strong>800 元</strong></div>
+        <div class="meta-card hero-box"><div class="muted-2">舊學員回娘家</div><strong>200 元</strong></div>
+        <div class="meta-card hero-box"><div class="muted-2">報名就送</div><strong style="font-size:24px">華穹 SC 軟體福利</strong></div>
+      </div>
+    </div>
+
+    <div class="hero-box">
+      <span class="badge">90秒體驗</span>
+      <h3>你的專屬數位分身</h3>
+      <p>用您的照片與聲音，現場1.5分鐘內生成100%仿真數位人影音。這不只是示範，更是您帶得走的實戰成果！</p>
+      <div class="proof-grid">
+        <div class="proof-card" style="padding:20px;background:#fff;border:1px solid #d8c0d5">
+          <div class="eyebrow">四大亮點</div>
+          <div style="display:grid;gap:8px;margin-top:12px;color:var(--muted)">
+            <div>• 現場 SC 系統 vs 主流 AI 實測大對決</div>
+            <div>• 90秒打造數位分身體驗</div>
+            <div>• 願景 AI 公益計畫工具整合</div>
+            <div>• 一年參與20堂課，隔年免續約費</div>
+          </div>
+        </div>
+        <div class="proof-card" style="padding:20px;background:#f0e0f0;border:1px solid #d8c0d5">
+          <div class="eyebrow">AI 實力展示</div>
+          <p style="margin:10px 0 0;color:var(--muted)">這是由 AI 輔助生成，你看到的就是 Grok 一頁式網站的效果。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="agenda">
+  <div class="container">
+    <div class="eyebrow">活動流程</div>
+    <h2>兩場並行，一天搞定 AI 實戰</h2>
+    <p class="section-lead">09:30-12:00 舊生深度培訓　｜　13:30-16:30 新友實戰論壇<br>從對標演示到親手操作，讓您真正學到會、用得上。</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <div class="flow-sub">實測對決</div>
+        <div class="flow-title">SC 系統 vs 主流 AI</div>
+        <p class="flow-text">同樣指令，現場比拼生成速度、4K畫質與零門檻操作。</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <div class="flow-sub">親手體驗</div>
+        <div class="flow-title">90秒數位分身</div>
+        <p class="flow-text">上傳照片與聲音，當場生成專屬數位人影音。</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <div class="flow-sub">工具整合</div>
+        <div class="flow-title">願景 AI 公益計畫</div>
+        <p class="flow-text">Grok 影片、一鍵拆解爆款影片等神級工具教學。</p>
+      </div>
+    </div>
+
+    <div class="fit-grid">
+      <div class="fit-card"><strong>適合誰參加</strong><p style="margin:8px 0 0;color:var(--muted)">想輕鬆創作的自媒體新手</p></div>
+      <div class="fit-card"><strong>適合誰參加</strong><p style="margin:8px 0 0;color:var(--muted)">想提升獲客力的老闆與創業者</p></div>
+      <div class="fit-card"><strong>適合誰參加</strong><p style="margin:8px 0 0;color:var(--muted)">已有 SC 系統的舊學員</p></div>
+      <div class="fit-card"><strong>適合誰參加</strong><p style="margin:8px 0 0;color:var(--muted)">想零門檻入門 AI 的素人</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="highlight">
+  <div class="container">
+    <div class="eyebrow">最大誠意</div>
+    <h2>學到會 + 送軟體 + 免續約</h2>
+    <p>一年內參與 20 堂線上課程，隔年系統續約費直接免除！<br><strong>每續約一次即享此福利</strong>，把學費變成您的長期數位資產。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container price-wrap">
+    <div>
+      <div class="eyebrow">為什麼現在參加</div>
+      <h2>別再被高額月費綁住</h2>
+      <p class="section-lead">市面 AI 工具月費不斷疊加，我們用最簡單的方式，讓您一次看到真正成果。</p>
+      <div style="display:grid;gap:12px;margin-top:18px;color:var(--muted)">
+        <div>✔ 現場實測 + 親手體驗，學完立刻能用</div>
+        <div>✔ 800 元體驗價，包含數位分身與工具教學</div>
+        <div>✔ 推薦新朋友再贈 $200 點數</div>
+      </div>
+    </div>
+
+    <div class="price-box">
+      <div class="eyebrow">報名優惠</div>
+      <div class="price">800</div>
+      <div style="font-weight:900;color:var(--accent);font-size:26px">新朋友體驗價</div>
+      <div class="checklist">
+        <div>✔ 現場 AI 實戰教學與體驗</div>
+        <div>✔ 90 秒數位分身生成</div>
+        <div>✔ SC 系統對標演示</div>
+        <div>✔ 願景 AI 公益計畫介紹</div>
+        <div>✔ 推薦禮 $200 點數</div>
+      </div>
+
+      <!-- 報名送好禮 -->
+      <div style="margin-top:22px;padding:18px 20px;background:linear-gradient(135deg,#f0e0f0,#faf0ff);border:1.5px solid var(--gold);border-radius:18px;">
+        <div style="font-size:15px;font-weight:900;letter-spacing:.12em;color:var(--accent);margin-bottom:12px;">🎁 報名送好禮</div>
+        <div style="display:grid;gap:10px;font-size:16px;color:var(--text);line-height:1.6;">
+          <div style="display:flex;align-items:flex-start;gap:8px;">
+            <span style="font-size:18px;flex-shrink:0;">🔥</span>
+            <span><strong style="color:var(--accent-2);">#銷冠名片王</strong> 正式登場！</span>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:8px;">
+            <span style="font-size:18px;flex-shrink:0;">🤖</span>
+            <span><strong style="color:var(--accent);">SweetyAI Notion</strong></span>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:8px;">
+            <span style="font-size:18px;flex-shrink:0;">💎</span>
+            <span><strong style="color:var(--accent);">荷緻形象</strong> 諮詢（市價 $1,800）</span>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-primary" href="#signup" style="width:100%">我要報名卡位</a>
+      </div>
+      <div style="margin-top:16px;text-align:center;font-size:19px;color:var(--accent);font-weight:900">
+        舊學員只要 200 元（場地清潔費）
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section testimonial-section">
+  <div class="container">
+    <div class="eyebrow">學員見證</div>
+    <h2>他們已經開始改變，你準備好了嗎？</h2>
+    <p class="section-lead">從0到會用AI，從嘗試到開始變現，這些都是正在發生的真實案例</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px;">
+
+      <div class="card"><p>我是一個英文老師，當我用 AI 製作教材之後，學生變得更有興趣學習，我們的互動也變得更加有趣，這大大增加了我的教學效果。</p><strong>學員 A｜英文老師</strong></div>
+
+      <div class="card"><p>我是一個銷售業務員，有了 AI 之後，它能讓我用最合適的方法來行銷自己的業務。</p><strong>學員 B｜銷售業務</strong></div>
+
+      <div class="card"><p>我是一個上班族，我希望透過學習 AI 之後，讓我的工作更加輕鬆、更有競爭力。</p><strong>學員 C｜上班族</strong></div>
+
+      <div class="card"><p>我是一個學生，剛開始學習 AI，希望能使用具有價格競爭力的產品。</p><strong>學員 D｜學生</strong></div>
+
+      <div class="card"><p>我是一個家庭主婦，因為身邊的人都在談論 AI，卻沒看到幾個人在好好使用，所以我來學習，讓我在家庭主婦之間能成為可以教她們 AI 的人。</p><strong>學員 E｜家庭主婦</strong></div>
+
+      <div class="card"><p>我是一個創業的老闆，我需要透過 AI 幫我做市場調查與數位行銷，這是我開始使用 AI 的原因。</p><strong>學員 F｜創業老闆</strong></div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="route section">
+  <div class="container">
+    <div class="eyebrow">報名方式</div>
+    <h2>掃碼或點擊即可加入 LINE</h2>
+    <p class="section-lead">報名後將通知詳細台中會場地址。</p>
+
+    <div class="route-grid">
+      <a href="#signup" style="text-decoration:none;color:inherit">
+        <div class="route-card">
+          <div class="route-head">
+            <div>
+              <strong style="font-size:24px">新朋友報名</strong>
+              <p style="margin:10px 0 0;color:var(--muted)">體驗價 $800，完整實戰教學</p>
+            </div>
+            <div class="entry-icon">
+              <div class="entry-emoji"><span>👤</span><span class="accent-mark">🌸</span></div>
+              <span>新手入門</span>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="#signup" style="text-decoration:none;color:inherit">
+        <div class="route-card">
+          <div class="route-head">
+            <div>
+              <strong style="font-size:24px">舊學員回娘家</strong>
+              <p style="margin:10px 0 0;color:var(--muted)">只需 $200 場地清潔費</p>
+            </div>
+            <div class="entry-icon">
+              <div class="entry-emoji team"><span>👥</span><span class="accent-mark">🔄</span></div>
+              <span>深度進階</span>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- 場地資訊三欄 -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px;">
+      <div class="route-card" style="background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(240,224,240,.6));">
+        <div style="font-size:32px;margin-bottom:10px;">📍</div>
+        <div class="eyebrow">上課地點</div>
+        <strong style="display:block;font-size:18px;line-height:1.5;color:var(--accent);margin-top:8px;">台中市北區<br>中清路一段100號</strong>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">郵遞區號 404</p>
+      </div>
+      <div class="route-card" style="background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(240,224,240,.6));">
+        <div style="font-size:32px;margin-bottom:10px;">🅿️</div>
+        <div class="eyebrow">停車資訊</div>
+        <strong style="display:block;font-size:18px;line-height:1.5;color:var(--accent);margin-top:8px;">地下停車場</strong>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">平日 $20／小時<br>假日 $30／小時</p>
+      </div>
+      <div class="route-card" style="background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(240,224,240,.6));">
+        <div style="font-size:32px;margin-bottom:10px;">🍱</div>
+        <div class="eyebrow">用餐方式</div>
+        <strong style="display:block;font-size:18px;line-height:1.5;color:var(--accent);margin-top:8px;">午餐自理</strong>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">附近餐廳、便利商店皆有，請自行安排</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="signup" id="signup">
+  <div class="container">
+    <div class="signup-card">
+      <div class="footer-cta">
+        <div>
+          <div class="eyebrow">立即行動</div>
+          <h2>名額有限，現在就卡位</h2>
+          <p class="section-lead">當天加入公益計畫還有驚喜點數加贈！推薦新朋友再送 $200 點數。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://lin.ee/rjiCsoa" target="_blank" rel="noopener noreferrer">點我立即報名</a>
+            <a class="btn btn-secondary" href="#digital-human-info">什麼是數位分身？</a>
+          </div>
+        </div>
+
+        <aside class="qr-panel">
+          <div class="qr-real">
+            <img src="line-qr.png" alt="LINE 報名 QR Code">
+          </div>
+          <div style="margin-top:18px;font-size:22px;font-weight:900;color:var(--accent)">掃碼或點擊立即報名</div>
+          <div style="margin-top:8px;font-size:14px;line-height:1.8;color:var(--muted)">加入 LINE 官方帳號後，即可完成報名登記。</div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="digital-human-info" style="padding-top:0;">
+  <div class="container">
+    <div class="proof-card" style="padding:28px;background:#fff;border:1px solid var(--line);max-width:980px;margin:0 auto;">
+      <div class="eyebrow">什麼是數位分身？</div>
+      <h2 style="font-size:clamp(28px,3.6vw,42px);margin-top:10px;">90秒打造您的 AI 虛擬角色</h2>
+      <div style="display:grid;gap:6px;color:var(--muted);font-size:19px;line-height:1.8;">
+        <p>使用您的照片與聲音，快速生成高度仿真的數位人。可用於短影音創作、品牌代言、自動回應等，大幅提升內容產出與獲客效率。</p>
+        <p>現場體驗後，您將了解如何將數位分身應用在自媒體與商業場景，真正把 AI 變成您的得力助手。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  華穹創新科技｜AI 諸葛 Lu 整合系統團隊｜2026 台中 AI 實戰論壇
+</footer>
+
+<div class="sticky">
+  <a class="primary" href="https://lin.ee/rjiCsoa" target="_blank" rel="noopener noreferrer">立即報名</a>
+  <a href="https://lin.ee/rjiCsoa" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+</div>
+
+<script>
+(function(){
+  const eventDate = new Date('2026-04-11T09:00:00+08:00').getTime();
+  const ids = {
+    days: document.getElementById('days'),
+    hours: document.getElementById('hours'),
+    minutes: document.getElementById('minutes'),
+    seconds: document.getElementById('seconds'),
+    liveCount: document.getElementById('live-count'),
+    remainingCount: document.getElementById('remaining-count')
+  };
+
+  const body = document.body;
+  const readingToggle = document.getElementById('reading-toggle');
+  const readingToggleText = document.getElementById('reading-toggle-text');
+  const readingToast = document.getElementById('reading-toast');
+
+  function pad(n){ return String(n).padStart(2,'0'); }
+
+  function updateCountdown(){
+    const now = Date.now();
+    const diff = eventDate - now;
+    if(diff <= 0){
+      ids.days.textContent = '00'; ids.hours.textContent = '00';
+      ids.minutes.textContent = '00'; ids.seconds.textContent = '00';
+      return;
+    }
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff / (1000*60*60)) % 24);
+    const minutes = Math.floor((diff / (1000*60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+    ids.days.textContent = pad(days);
+    ids.hours.textContent = pad(hours);
+    ids.minutes.textContent = pad(minutes);
+    ids.seconds.textContent = pad(seconds);
+  }
+
+  function updateLiveCount(){
+    const maxSeats = 60;
+    // 基準時間：2026-04-03 晚上8點，從28人開始
+    // 每5小時增加1人，預計4/10中午達到60人額滿
+    const baseDate = new Date('2026-04-03T20:00:00+08:00').getTime();
+    const now = Date.now();
+    const hoursPassed = Math.floor((now - baseDate) / (1000 * 60 * 60));
+    const increments = Math.max(0, Math.floor(hoursPassed / 5));
+    let current = 28 + increments;
+    if(current > maxSeats) current = maxSeats;
+
+    ids.liveCount.textContent = current;
+    ids.remainingCount.textContent = Math.max(0, maxSeats - current);
+  }
+
+  function isMobile(){
+    return window.matchMedia('(max-width: 640px)').matches;
+  }
+
+  function showToast(message){
+    if(!readingToast) return;
+    readingToast.textContent = message;
+    readingToast.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => readingToast.classList.remove('show'), 2800);
+  }
+
+  function syncToggleUI(){
+    const elder = body.classList.contains('elder-mode');
+    readingToggle.setAttribute('aria-pressed', elder ? 'true' : 'false');
+    readingToggleText.textContent = elder ? '一般模式' : '長輩模式';
+  }
+
+  function setReadingMode(mode, persist = true, toastMessage = ''){
+    body.classList.toggle('elder-mode', mode === 'elder');
+    syncToggleUI();
+    if(persist){
+      localStorage.setItem('reading_mode_preference', mode);
+    }
+    if(toastMessage){
+      showToast(toastMessage);
+    }
+  }
+
+  function detectSmartMode(){
+    const saved = localStorage.getItem('reading_mode_preference');
+    if(saved === 'elder' || saved === 'normal'){
+      setReadingMode(saved, false);
+      return;
+    }
+
+    if(!isMobile()){
+      setReadingMode('normal', false);
+      return;
+    }
+
+    let elderScore = 0;
+    const mobileWidth = Math.min(window.innerWidth, screen.width || window.innerWidth);
+    const touchDevice = window.matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if(touchDevice) elderScore += 1;
+    if(mobileWidth <= 430) elderScore += 1;
+    if(reducedMotion) elderScore += 1;
+
+    const initialScale = window.visualViewport ? window.visualViewport.scale : 1;
+    if(initialScale > 1.05) elderScore += 2;
+
+    if(elderScore >= 2){
+      setReadingMode('elder', false, '已自動切換為較好閱讀的大字模式');
+    }else{
+      setReadingMode('normal', false);
+    }
+
+    let pauseSignals = 0;
+    let lastScrollTop = window.scrollY;
+    let lastScrollTime = Date.now();
+    let behaviorTriggered = false;
+
+    function evaluateBehavior(){
+      if(behaviorTriggered || !isMobile() || body.classList.contains('elder-mode')) return;
+      const elapsed = Date.now() - startTime;
+      const scrollDepth = (window.scrollY + window.innerHeight) / Math.max(document.body.scrollHeight, window.innerHeight);
+
+      if(elapsed > 15000 && scrollDepth < 0.4){
+        elderScore += 1;
+      }
+      if(elderScore >= 2){
+        behaviorTriggered = true;
+        setReadingMode('elder', false, '已依閱讀行為切換為大字模式');
+      }
+    }
+
+    const startTime = Date.now();
+
+    window.addEventListener('scroll', () => {
+      const now = Date.now();
+      const currentTop = window.scrollY;
+      const distance = Math.abs(currentTop - lastScrollTop);
+      const gap = now - lastScrollTime;
+
+      if(gap > 2200 && distance < 180){
+        pauseSignals += 1;
+        if(pauseSignals >= 2){
+          elderScore += 1;
+        }
+      }
+
+      lastScrollTop = currentTop;
+      lastScrollTime = now;
+      evaluateBehavior();
+    }, { passive: true });
+
+    if(window.visualViewport){
+      window.visualViewport.addEventListener('resize', () => {
+        if(window.visualViewport.scale > 1.08 && !body.classList.contains('elder-mode') && isMobile()){
+          elderScore += 2;
+          evaluateBehavior();
+        }
+      });
+    }
+
+    setTimeout(evaluateBehavior, 18000);
+  }
+
+  readingToggle.addEventListener('click', () => {
+    const elder = body.classList.contains('elder-mode');
+    setReadingMode(elder ? 'normal' : 'elder', true, elder ? '已切換回一般模式' : '已切換為長輩模式');
+  });
+
+  window.addEventListener('resize', () => {
+    if(!isMobile()){
+      body.classList.remove('elder-mode');
+      syncToggleUI();
+    }else{
+      const saved = localStorage.getItem('reading_mode_preference');
+      if(saved === 'elder'){
+        body.classList.add('elder-mode');
+        syncToggleUI();
+      }
+    }
+  });
+
+  updateCountdown();
+  updateLiveCount();
+  detectSmartMode();
+  syncToggleUI();
+  setInterval(updateCountdown, 1000);
+  setInterval(updateLiveCount, 60000);
+})();
+</script>
+</body>
+</html>
